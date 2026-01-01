@@ -1,0 +1,12 @@
+<svg width="220" height="70" viewBox="0 0 220 70" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="220" height="70" rx="16" fill="white"/>
+  <g transform="translate(18 10)">
+    <circle cx="26" cy="16" r="12" fill="#F28C1D"/>
+    <path d="M26 6C30.4183 6 34 9.58172 34 14C34 18.4183 30.4183 22 26 22C21.5817 22 18 18.4183 18 14C18 9.58172 21.5817 6 26 6Z" stroke="#0B3052" stroke-width="2"/>
+    <path d="M12 44C12 34.058 20.058 26 30 26H22C12 26 4 34.058 4 44V48H48V44C48 34.058 39.942 26 30 26" fill="#0B3052"/>
+    <rect x="12" y="34" width="28" height="16" rx="6" fill="#00AEB4" opacity="0.25"/>
+    <path d="M24 38L27 42L34 34" stroke="#00AEB4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="90" y="38" font-family="'Poppins', 'Segoe UI', sans-serif" font-size="26" font-weight="700" fill="#0B3052">Hello<tspan fill="#E53935">Bima</tspan></text>
+  <text x="90" y="55" font-family="'Poppins', 'Segoe UI', sans-serif" font-size="13" font-weight="500" fill="#00AEB4">Digital Insurance Point</text>
+</svg>

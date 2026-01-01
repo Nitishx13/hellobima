@@ -1,0 +1,7 @@
+<svg width="180" height="60" viewBox="0 0 180 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="180" height="60" rx="12" fill="white"/>
+  <circle cx="32" cy="30" r="18" fill="#F37521"/>
+  <path d="M32 16L40 30L32 44L24 30L32 16Z" fill="#A62B3C"/>
+  <text x="60" y="28" font-family="'Poppins', 'Segoe UI', sans-serif" font-size="16" font-weight="700" fill="#0B3052">ICICI</text>
+  <text x="60" y="44" font-family="'Poppins', 'Segoe UI', sans-serif" font-size="14" font-weight="500" fill="#0B3052">Prudential</text>
+</svg>

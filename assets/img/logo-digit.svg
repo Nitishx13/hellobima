@@ -1,0 +1,7 @@
+<svg width="180" height="60" viewBox="0 0 180 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="180" height="60" rx="12" fill="#fff"/>
+  <circle cx="32" cy="30" r="12" fill="#1B1F3B"/>
+  <circle cx="32" cy="30" r="6" fill="#FDC300"/>
+  <text x="60" y="32" font-family="'Poppins', 'Segoe UI', sans-serif" font-size="18" font-weight="700" fill="#1B1F3B">Go Digit</text>
+  <text x="60" y="46" font-family="'Poppins', 'Segoe UI', sans-serif" font-size="13" font-weight="500" fill="#1B1F3B">Insurance</text>
+</svg>

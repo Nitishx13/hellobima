@@ -1,0 +1,7 @@
+<svg width="160" height="60" viewBox="0 0 160 60" xmlns="http://www.w3.org/2000/svg" fill="none">
+  <rect width="160" height="60" rx="12" fill="#fff"/>
+  <rect x="16" y="14" width="28" height="28" rx="4" fill="#D32F2F"/>
+  <rect x="24" y="22" width="28" height="28" rx="4" fill="#F9A825"/>
+  <text x="60" y="32" font-family="'Poppins', 'Segoe UI', sans-serif" font-size="16" font-weight="700" fill="#0B3052">HDFC</text>
+  <text x="60" y="48" font-family="'Poppins', 'Segoe UI', sans-serif" font-size="14" font-weight="500" fill="#0B3052">Life</text>
+</svg>

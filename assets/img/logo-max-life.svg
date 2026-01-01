@@ -1,0 +1,7 @@
+<svg width="180" height="60" viewBox="0 0 180 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="180" height="60" rx="12" fill="white"/>
+  <path d="M20 40V20L30 34L40 20V40" stroke="#0B3052" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="30" cy="24" r="6" fill="#FF7043"/>
+  <text x="60" y="30" font-family="'Poppins', 'Segoe UI', sans-serif" font-size="16" font-weight="700" fill="#0B3052">Max Life</text>
+  <text x="60" y="45" font-family="'Poppins', 'Segoe UI', sans-serif" font-size="13" font-weight="500" fill="#0B3052">Insurance</text>
+</svg>
